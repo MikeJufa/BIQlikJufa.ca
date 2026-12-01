@@ -38,7 +38,7 @@ The contact forms post to [FormSubmit](https://formsubmit.co), which emails each
 
 ## Before launch: replace placeholders
 
-- [ ] Email `zf328@hotmail.com` and phone `+1 (416) 000-0000` (header, footer, contact pages)
+- [ ] Email `zf328@hotmail.com` and phone `+1 (416) 303-7888` (header, footer, contact pages)
 - [ ] LinkedIn URL (footer)
 - [ ] Testimonials and example engagements (marked with orange "Placeholder" labels)
 - [ ] Founding story, team bios and photos (about pages)
