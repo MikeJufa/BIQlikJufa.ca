@@ -11,7 +11,7 @@ Marketing website for **BI Qlik Jufa**, a Qlik and business intelligence consult
 | `training.html` | `fr/formation.html` | Course catalogue |
 | `clients.html` | `fr/clients.html` | Clients and example engagements |
 | `about.html` | `fr/a-propos.html` | About |
-| `contact.html` | `fr/contact.html` | Contact form (Netlify Forms) |
+| `contact.html` | `fr/contact.html` | Contact form (FormSubmit, emails zf328@hotmail.com) |
 | `thank-you.html` | `fr/merci.html` | Form success page |
 | `404.html` | `fr/404.html` | Not found |
 
@@ -30,8 +30,11 @@ Then open http://localhost:3000. Pages use root-relative paths (`/assets/...`), 
 ## Deploy (Netlify)
 
 1. In Netlify, choose **Add new site → Import from Git** and pick this repo. Leave the build command empty and set the publish directory to `.`.
-2. Under **Forms → Form notifications**, add an email notification for the `contact` form.
-3. Add the custom domain `biqlikjufa.ca`.
+2. Add the custom domain `biqlikjufa.ca`.
+
+## Contact form
+
+The contact forms post to [FormSubmit](https://formsubmit.co), which emails each enquiry to the address in the form's `action`, so they work on any host. The first submission triggers a one-time activation email from FormSubmit: click the link in it, or later submissions are not delivered. To change the recipient, edit the `action` URL in both contact pages.
 
 ## Before launch: replace placeholders
 
