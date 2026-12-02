@@ -11,7 +11,7 @@ Marketing website for **BI Qlik Jufa**, a Qlik and business intelligence consult
 | `training.html` | `fr/formation.html` | Course catalogue |
 | `clients.html` | `fr/clients.html` | Clients and example engagements |
 | `about.html` | `fr/a-propos.html` | About |
-| `contact.html` | `fr/contact.html` | Contact form (FormSubmit, emails zf328@hotmail.com) |
+| `contact.html` | `fr/contact.html` | Contact form (FormSubmit, emails bi@biqlikjufa.ca) |
 | `thank-you.html` | `fr/merci.html` | Form success page |
 | `404.html` | `fr/404.html` | Not found |
 
@@ -38,7 +38,7 @@ The contact forms post to [FormSubmit](https://formsubmit.co), which emails each
 
 ## Before launch: replace placeholders
 
-- [ ] Email `zf328@hotmail.com` and phone `+1 (416) 303-7888` (header, footer, contact pages)
+- [ ] Email `bi@biqlikjufa.ca` and phone `+1 (416) 303-7888` (header, footer, contact pages)
 - [ ] LinkedIn URL (footer)
 - [ ] Testimonials and example engagements (marked with orange "Placeholder" labels)
 - [ ] Founding story, team bios and photos (about pages)
