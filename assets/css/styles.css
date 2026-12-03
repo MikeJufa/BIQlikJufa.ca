@@ -291,3 +291,14 @@ p { margin: 0 0 1em; }
 
 /* When a client has no logo file yet, don't repeat its name under the text fallback */
 .client-tile-logo:has(.wordmark:not([hidden])) + b { display: none; }
+
+/* Pricing */
+.pricing-grid { align-items: stretch; }
+.price-card { display: flex; flex-direction: column; }
+.price-card h3 { margin-bottom: 6px; }
+.price-card .price { margin: 14px 0 4px; color: var(--navy); font-size: 2.3rem; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; }
+.price-card .price small { display: block; margin-top: 6px; font-size: .95rem; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+.price-card ul { flex: 1; margin-bottom: 24px; }
+.price-card .btn { align-self: flex-start; }
+.price-card--featured { border: 2px solid var(--green); box-shadow: var(--shadow); }
+.pricing-note { max-width: 720px; margin: 32px auto 0; text-align: center; color: var(--muted); font-size: .95rem; }
