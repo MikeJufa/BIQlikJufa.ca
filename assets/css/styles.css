@@ -277,6 +277,9 @@ p { margin: 0 0 1em; }
 .footer-grid li { margin-bottom: .55em; }
 .site-footer .logo { display: inline-flex; background: var(--white); padding: 10px 16px; border-radius: 10px; margin-bottom: 14px; }
 .site-footer .logo img { height: 40px; }
+.footer-qr { margin: 20px 0 0; display: flex; align-items: center; gap: 14px; }
+.footer-qr img { width: 112px; height: 112px; background: var(--white); border-radius: 8px; padding: 4px; }
+.footer-qr figcaption { font-size: .85rem; color: #b8c5d6; max-width: 150px; line-height: 1.4; }
 .footer-bottom { border-top: 1px solid rgba(255,255,255,.12); padding-top: 24px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: .85rem; }
 @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; } }
