@@ -48,13 +48,6 @@
     el.textContent = new Date().getFullYear();
   });
 
-  // Contact form: FormSubmit needs an absolute URL for the redirect after sending,
-  // so build it from whichever host the site is running on.
-  document.querySelectorAll("form[data-next]").forEach(function (form) {
-    var next = form.querySelector('input[name="_next"]');
-    if (next) next.value = new URL(form.getAttribute("data-next"), window.location.origin).href;
-  });
-
   // Pre-select enquiry type from ?interest=training
   var interest = new URLSearchParams(window.location.search).get("interest");
   var select = document.getElementById("interest");

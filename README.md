@@ -34,7 +34,7 @@ Then open http://localhost:3000. Pages use root-relative paths (`/assets/...`), 
 
 ## Contact form
 
-The contact forms post to [FormSubmit](https://formsubmit.co), which emails each enquiry to the address in the form's `action`, so they work on any host. The first submission triggers a one-time activation email from FormSubmit: click the link in it, or later submissions are not delivered. To change the recipient, edit the `action` URL in both contact pages.
+The contact forms use [Netlify Forms](https://docs.netlify.com/forms/setup/): Netlify detects the `data-netlify` forms at deploy time and stores each submission (forms `contact` and `contact-fr`). To have enquiries emailed to bi@biqlikjufa.ca, in the Netlify dashboard enable form detection (Project configuration → Forms), redeploy, then add an email notification under Forms → Form notifications for each form. After sending, visitors land on `/thank-you.html` or `/fr/merci.html` (the form's `action`).
 
 ## Before launch: replace placeholders
 

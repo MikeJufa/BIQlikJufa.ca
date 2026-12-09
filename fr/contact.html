@@ -49,12 +49,11 @@
   <span class="eyebrow">Contact</span><h1>Discutons</h1><p class="hero-lead">Parlez-nous de votre projet ou de vos besoins de formation et nous vous répondrons en un jour ouvrable.</p>
 </div></section>
 <section class="section"><div class="container split" style="align-items:start">
-  <form class="form" name="contact" method="POST" action="https://formsubmit.co/bi@biqlikjufa.ca" data-next="/fr/merci.html">
-    <input type="hidden" name="_subject" value="Nouvelle demande (FR) – biqlikjufa.ca">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_next" value="https://biqlikjufa.ca/fr/merci.html">
+  <form class="form" name="contact-fr" method="POST" action="/fr/merci.html" data-netlify="true" data-netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="contact-fr">
+    <input type="hidden" name="subject" value="Nouvelle demande (FR) – biqlikjufa.ca">
     <input type="hidden" name="language" value="fr">
-    <p class="hidden"><label>Ne remplissez pas ce champ si vous êtes humain : <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+    <p class="hidden"><label>Ne remplissez pas ce champ si vous êtes humain : <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
     <div class="form-row">
       <div><label for="name">Nom complet</label><input id="name" name="name" autocomplete="name" required></div>
       <div><label for="company">Entreprise</label><input id="company" name="company" autocomplete="organization"></div>
